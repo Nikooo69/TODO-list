@@ -2,7 +2,7 @@
 
 Konzolová aplikácia v jazyku Java na správu úloh a poznámok (TODO zoznamov). Umožňuje vytvárať viacero samostatných zoznamov úloh, pridávať do nich položky s voliteľným termínom splnenia (deadline), označovať ich ako splnené a prehľadne ich triediť.
 
----
+
 
 ## Funkcionality programu
 
@@ -18,5 +18,3 @@ Konzolová aplikácia v jazyku Java na správu úloh a poznámok (TODO zoznamov)
     - Výpis všetkých položiek vo vybranom TODO zozname
     - Zoradenie položiek podľa názvu (abecedne) s tým, že splnené položky sú vždy na konci
     - Zoradenie položiek podľa termínu splnenia (deadline) s tým, že položky bez termínu a splnené položky sú na konci
-
----
